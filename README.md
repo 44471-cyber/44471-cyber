@@ -1,16 +1,14 @@
 ## Hi there 👋
+<!-- More info about me soon -->
+## GitHub
+<div align="center">
+  
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=44471-cyber&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=github_dark" alt="GitHub stats">
 
-<!--
-**44471-cyber/44471-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img height="165" src="https://streak-stats.demolab.com/?user=44471-cyber&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 
-Here are some ideas to get you started:
+<br>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=44471-cyber&layout=compact&langs_count=8&hide_border=true&theme=github_dark" alt="Top languages" />
+
+</div>
