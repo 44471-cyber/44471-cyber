@@ -1,8 +1,9 @@
-## Hi there 👋
-<!-- More info about me soon -->
-## GitHub
 <div align="center">
-  
+
+## Hi there 👋
+I'm <i>"44471-cyber"</i>, a regular dude who has been interested in coding since late 2025!
+## GitHub
+
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=44471-cyber&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=github_dark" alt="GitHub stats"/>
 
 <img height="165" src="https://streak-stats.demolab.com/?user=44471-cyber&theme=github-dark-blue&hide_border=true" alt="GitHub streak"/>
