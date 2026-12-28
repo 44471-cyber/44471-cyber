@@ -1,6 +1,6 @@
 <div align="center">
 
-## Hi there 👋
+# Hi there 👋
 I'm <i>"44471-cyber"</i>, a teen who has been interested in coding since late 2025!
 ## GitHub
 
